@@ -8,6 +8,5 @@ The order may differ depending on the setup
 * Read Eml file (to extract contact information)
 * Read Dwc file line
 * Process data line
-* Insert processed data line
-* Insert raw data line
-* Insert contact information
+* Stream raw and processed data line as object
+* Stream resource information
