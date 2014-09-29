@@ -1,1 +1,1 @@
-Resource Management
+The lontra-harvester is managing resource with a simple table (`resource_management`) allowing to harvester DarwinCore Archive file from local and/or remote locations.
