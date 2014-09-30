@@ -4,7 +4,7 @@ The lontra-harvester permits import of an occurrence Darwin Core Archive (DwC-A)
 
 ### Topics
 * [Concepts](wiki/Concepts)
-* [ResourceManagement](wiki/ResourceManagement)
+* [Resource Management](wiki/ResourceManagement)
 * [Harvester Jobs](wiki/HarvesterJobs)
 * [FAQ](wiki/FAQ)
 
