@@ -2,18 +2,16 @@
 
 The lontra-harvester permits import of an occurrence Darwin Core Archive (DwC-A) into a relational database. In addition to retaining original entries in the DwC-A, entries are processed. The design was inspired by the [SpringBatch](http://projects.spring.io/spring-batch/) project.
 
-Topics:
+### Topics
+* [Concepts](wiki/Concepts)
 * [ResourceManagement](wiki/ResourceManagement)
 * [Harvester Jobs](wiki/HarvesterJobs)
+* [FAQ](wiki/FAQ)
 
-Setup:
+### Setup
 * [Source Setup](wiki/SourceSetup)
 * [Setup](wiki/Setup)
 
-Additional information:
-* [Concepts](wiki/Concepts)
-* [FAQ](wiki/FAQ)
-
-Developers:
+### Developers
 * [Implement DwC extension](wiki/ImplementExtension)
 * [Customization](wiki/Customization)
