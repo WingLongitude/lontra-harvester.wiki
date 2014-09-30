@@ -4,11 +4,11 @@ The lontra-harvester permits import of an occurrence Darwin Core Archive (DwC-A)
 
 Additional information:
 * [Concepts](wiki/Concepts)
-* [Source Setup](https://github.com/Canadensys/canadensys-harvester/wiki/SourceSetup)
-* [Setup](https://github.com/Canadensys/canadensys-harvester/wiki/Setup)
-* [Harvester Jobs](https://github.com/Canadensys/canadensys-harvester/wiki/HarvesterJobs)
-* [FAQ](https://github.com/Canadensys/canadensys-harvester/wiki/FAQ)
+* [Source Setup](wiki/SourceSetup)
+* [Setup](wiki/Setup)
+* [Harvester Jobs](wiki/HarvesterJobs)
+* [FAQ](wiki/FAQ)
 
 Developers:
-* [Implement DwC extension](https://github.com/Canadensys/canadensys-harvester/wiki/ImplementExtension)
-* [Customization](https://github.com/Canadensys/canadensys-harvester/wiki/Customization)
+* [Implement DwC extension](wiki/ImplementExtension)
+* [Customization](wiki/Customization)
