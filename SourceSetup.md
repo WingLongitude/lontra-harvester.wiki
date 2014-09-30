@@ -11,7 +11,7 @@ mvn install
 ## The project
 Checkout the code:
 ```bash
-git clone git@github.com:Canadensys/canadensys-harvester.git
+git clone git@github.com:WingLongitude/lontra-harvester.git
 ```
 The Canadensys Harvester is split into 3 modules:
  * canadensys-harvester-lib
