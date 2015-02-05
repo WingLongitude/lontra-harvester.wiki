@@ -13,23 +13,23 @@ A step should include a reader, a processor and a writer.
 ##Task
 Must implement `ItemTaskIF`
 
-A task does not include any reader, processor or writer. It could received some simple data using
+A task does not include any reader, processor or writer. It can receive some simple data using
 the `sharedParameters`.
 
 ##Processor
 Must implement `ItemProcessorIF<T,V>`
 
-A processor take one object and process it into a new object.
+A processor takes one object and processes it into a new object. Ex.: OccurrenceProcessor class receives a OccurrenceRawModel and sharedParameters in order to set an OccurrenceModel object given it's raw version of the occurrence as published in the DwcA.
 
 ##Mapper
 Must implement `ItemMapperIF<T>`
 
-A mapper map a set of properties values as string to a specific object.
+A mapper maps a set of properties values as string to a specific object.
 
 ##Reader
 Must implement `ItemReaderIF<T>`
 
-A reader reads from a data source and give an object back.
+A reader reads from a data source and returns an object.
 
 ##Writer
 Must implement `ItemWriterIF<T>`
