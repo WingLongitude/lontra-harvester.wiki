@@ -9,3 +9,4 @@ Once we have the entire DwcA file loader into the buffer schema, we can move it 
 * Move all the records of the resource
 * Compute the unique values
 * Record import event
+* Post process data (Eg.: update record counts, set occurrence fields required to build unique values, etc.)
