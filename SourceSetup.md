@@ -1,5 +1,5 @@
 ## Local dependencies
-The Canadensys Harvester relies on 1 component that is not yet available in a central repository. You would need to clone them and install it locally:
+The Lontra Harvester relies on 1 component that is not yet available in a central repository. You would need to clone them and install it locally:
 
 **narwhal-processor**
 ```bash
@@ -13,10 +13,10 @@ Checkout the code:
 ```bash
 git clone git@github.com:WingLongitude/lontra-harvester.git
 ```
-The Canadensys Harvester is split into 3 modules:
- * canadensys-harvester-lib
- * canadensys-harvester-ui
- * canadensys-harvester-node
+The Lontra Harvester is split into 3 modules:
+ * lontra-harvester-lib
+ * lontra-harvester-ui
+ * lontra-harvester-node
 
 Create an Eclipse project:
 ```bash
@@ -28,11 +28,12 @@ mvn eclipse:eclipse
 mvn clean package
 ```
 The resulting jar(s) will be:
- * UI in `canadensys-harvester-ui/target` folder.
- * Node in `canadensys-harvester-node/target` folder.
+ * UI, in `lontra-harvester-ui/target` folder.
+ * Node, in `lontra-harvester-node/target` folder.
+
 To run the application on another machine, you will need the node jar file, the `lib` and the `config` folder.
 
-Alternatively, you might want to only build the canadensys-harvester-lib to include it in your project:
+Alternatively, you might want to build only the lontra-harvester-lib to include it in your project:
 ```bash
-mvn --projects canadensys-harvester-lib clean package
+mvn --projects lontra-harvester-lib clean package
 ```
