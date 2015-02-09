@@ -1,4 +1,4 @@
-#Canadensys Harvester concepts
+#Lontra Harvester concepts
 
 ##Job
 Should extend `AbstractProcessingJob`
