@@ -13,10 +13,11 @@ Checkout the code:
 ```bash
 git clone git@github.com:WingLongitude/lontra-harvester.git
 ```
-The Lontra Harvester is split into 3 modules:
+The Lontra Harvester is split into 4 modules:
  * lontra-harvester-lib
  * lontra-harvester-ui
  * lontra-harvester-node
+ * lontra-harvester-cli
 
 Create an Eclipse project:
 ```bash
@@ -30,6 +31,7 @@ mvn clean package
 The resulting jar(s) will be:
  * UI, in `lontra-harvester-ui/target` folder.
  * Node, in `lontra-harvester-node/target` folder.
+ * Command-line tool, in `lontra-harvester-cli/target` folder.
 
 To run the application on another machine, you will need the node jar file, the `lib` and the `config` folder.
 
