@@ -2,7 +2,7 @@
  * Java >= 7
  * Maven >= 3
 
-Maven should also point to the Java >= 7 JDK. You can check that by running `mvn -version`.
+Maven should point to the Java >= 7 JDK. You can check that by running `mvn -version`.
 
 ## Local dependencies
 The Lontra Harvester relies on 1 component that is not yet available in a central repository. You would need to clone them and install it locally:
@@ -45,3 +45,7 @@ Alternatively, you might want to build only the lontra-harvester-lib to include 
 ```bash
 mvn --projects lontra-harvester-lib clean package
 ```
+
+## Possible issues
+* Maven failing on `Fatal error compiling: invalid target release: 1.7`
+ * Check that `mvn -version` is point to a JDK >= 7
