@@ -48,4 +48,4 @@ mvn --projects lontra-harvester-lib clean package
 
 ## Possible issues
 * Maven failing on `Fatal error compiling: invalid target release: 1.7`
- * Check that `mvn -version` is point to a JDK >= 7
+ * Check that `mvn -version` points to a JDK >= 7
