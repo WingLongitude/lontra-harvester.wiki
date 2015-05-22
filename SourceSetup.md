@@ -12,6 +12,10 @@ The Lontra Harvester relies on 1 component that is not yet available in a centra
 git clone git@github.com:Canadensys/narwhal-processor.git
 cd narwhal-processor
 mvn install
+
+git clone git@github.com:WingLongitude/shared-dictionaries.git
+cd shared-dictionaries
+mvn install
 ```
 
 ## The project
