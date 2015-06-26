@@ -1,6 +1,7 @@
 This page explains the different 'steps' involved in the lontra harvesting process. This process is split into different jobs. Those jobs are based on some [assumptions](https://github.com/Canadensys/canadensys-harvester/wiki/Assumptions).
 
-# Import Darwin Core Archive into buffer space
+# ImportDwcA Job 
+Import Darwin Core Archive into buffer space
 
 This step allows to import the content of a Darwin Core Archive into the buffer schema. The usage of a buffer schema ensure data integrity on the public portion of the portal during the import process.
 
@@ -13,7 +14,8 @@ This step allows to import the content of a Darwin Core Archive into the buffer 
 * Stream resource information as object as object in JMS
 * Wait from completion
 
-# Move to public schema
+# MoveToPublic Job
+Move to public schema
 
 Once we have the entire Dwc-A file loaded into the buffer schema, we can move it to the publicly visible schema.
 
@@ -23,3 +25,5 @@ Once we have the entire Dwc-A file loaded into the buffer schema, we can move it
 * Compute the unique values
 * Record import event
 * Post process data (Eg.: update record counts, set occurrence fields required to build unique values, etc.)
+
+# ComputeUniqueValue job
