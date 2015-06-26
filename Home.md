@@ -4,7 +4,7 @@ The lontra-harvester permits import of an occurrence Darwin Core Archive (DwC-A)
 
 ### Topics
 * [Concepts](wiki/Concepts)
-* [Harvester Jobs](wiki/HarvesterJobs)
+* [Harvest Sequence](wiki/Harvest-Sequence)
 * [FAQ](wiki/FAQ)
 
 ### Setup
