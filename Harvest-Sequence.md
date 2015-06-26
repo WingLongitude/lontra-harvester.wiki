@@ -1,0 +1,1 @@
+This page explains the different 'steps' involved in the lontra harvesting process.
