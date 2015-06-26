@@ -1,6 +1,8 @@
 
 ## Database migration
-The `lontra-cli` allows you to apply database migration script.
+The `lontra-cli` allows you to apply database migration script. Migration scripts are managed by Liquibase, more information available in the [liger-data-access](https://github.com/WingLongitude/liger-data-access/wiki/Liquibase) wiki.
+
+**Note**: Rollback scripts are not yet fully functional, in doubt about the migration scripts, backup you database manually before applying them.
 
 Before you apply a database migration, you can run it as `dryrun` to display all changes that will be applied:
 ```bash
