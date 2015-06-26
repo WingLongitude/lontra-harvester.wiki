@@ -12,3 +12,14 @@ This step allows to import the content of a Darwin Core Archive into the buffer 
 * Stream raw and processed data line as object in JMS
 * Stream resource information as object as object in JMS
 * Wait from completion
+
+# Move to public schema
+
+Once we have the entire Dwc-A file loaded into the buffer schema, we can move it to the publicly visible schema.
+
+* Process GIS columns (in buffer schema)
+* Delete previous records for the resource
+* Move all the records of the resource
+* Compute the unique values
+* Record import event
+* Post process data (Eg.: update record counts, set occurrence fields required to build unique values, etc.)
