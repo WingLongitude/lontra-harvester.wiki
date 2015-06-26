@@ -1,4 +1,4 @@
-* [GenericComponents](https://github.com/WingLongitude/lontra-harvester/wiki/GenericComponents)
+* [GenericComponents](wiki/GenericComponents)
 * [Implement DwC extension](wiki/ImplementExtension)
 * [Customization](wiki/Customization)
 
