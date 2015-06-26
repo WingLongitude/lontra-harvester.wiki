@@ -12,5 +12,4 @@ The lontra-harvester permits import of an occurrence Darwin Core Archive (DwC-A)
 * [Setup](wiki/Setup)
 
 ### Developers
-* [Implement DwC extension](wiki/ImplementExtension)
-* [Customization](wiki/Customization)
+* [Developer documentation](wiki/Developer-documentation)
