@@ -13,3 +13,8 @@ If you want to apply the migration simply run:
 ```bash
 java -jar lontra-harvester-cli-1.1-SNAPSHOT.jar --migrate apply
 ```
+
+## View status of resources
+```bash
+java -jar lontra-harvester-cli-1.1-SNAPSHOT.jar --status
+```
