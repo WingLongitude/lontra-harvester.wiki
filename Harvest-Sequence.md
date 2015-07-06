@@ -21,7 +21,7 @@ Move to public schema
 Once we have the entire Dwc-A file loaded into the buffer schema, we can move it to the publicly visible schema.
 The class responsible for this job is [MoveToPublicSchemaJob](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/java/net/canadensys/harvester/occurrence/job/MoveToPublicSchemaJob.java).
 
-* Process GIS columns (in buffer schema)
+* Process GIS columns (in buffer schema) - [ComputeGISDataTask](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/java/net/canadensys/harvester/occurrence/task/ComputeGISDataTask.java)
 * Process multimedia columns - [taskDefinitions.xml](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/resources/taskDefinitions.xml)
 * Delete previous records for the resource
 * Move all the records of the resource
