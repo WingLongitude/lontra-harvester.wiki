@@ -7,6 +7,7 @@ This job allows to import the content of a Darwin Core Archive into the buffer s
 
 ## Distributed setup (using nodes)
 * Read Dwc-A (locally or remotely) - [PrepareDwcaTask](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/java/net/canadensys/harvester/occurrence/task/PrepareDwcaTask.java)
+* Remove previous records from this resouce in buffer schema [taskDefinitions.xml](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/resources/taskDefinitions.xml)
 * Read EML file (to extract contact information) - [DwcaEmlReader](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/java/net/canadensys/harvester/occurrence/reader/DwcaEmlReader.java)
 * Read Dwc file line - [DwcaItemReader](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/java/net/canadensys/harvester/occurrence/reader/DwcaItemReader.java)
 * Process data line - [OccurrenceProcessor](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/java/net/canadensys/harvester/occurrence/processor/OccurrenceProcessor.java)
