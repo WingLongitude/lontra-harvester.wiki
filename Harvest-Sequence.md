@@ -3,7 +3,7 @@ This page explains the different 'steps' involved in the lontra harvesting proce
 # ImportDwcA Job 
 Import Darwin Core Archive into buffer space
 
-This step allows to import the content of a Darwin Core Archive into the buffer schema. The usage of a buffer schema ensure data integrity on the public portion of the portal during the import process.
+This job allows to import the content of a Darwin Core Archive into the buffer schema. The usage of a buffer schema ensure data integrity on the public portion of the portal during the import process. The class responsible for this job is [ImportDwcaJob](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/java/net/canadensys/harvester/occurrence/job/ImportDwcaJob.java).
 
 ## Distributed setup (using nodes)
 * Read Dwc-A (locally or remotely) - [PrepareDwcaTask](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/java/net/canadensys/harvester/occurrence/task/PrepareDwcaTask.java)
