@@ -7,7 +7,7 @@ This job allows to import the content of a Darwin Core Archive into the buffer s
 
 ## Distributed setup (using nodes)
 * Read Dwc-A (locally or remotely) - [PrepareDwcaTask](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/java/net/canadensys/harvester/occurrence/task/PrepareDwcaTask.java)
-* Remove previous records from this resouce in buffer schema [taskDefinitions.xml](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/resources/taskDefinitions.xml)
+* Remove previous records from this resource in buffer schema - [taskDefinitions.xml](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/resources/taskDefinitions.xml)
 * Read EML file (to extract contact information) - [DwcaEmlReader](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/java/net/canadensys/harvester/occurrence/reader/DwcaEmlReader.java)
 * Read Dwc file line - [DwcaItemReader](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/java/net/canadensys/harvester/occurrence/reader/DwcaItemReader.java)
 * Process data line - [OccurrenceProcessor](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/java/net/canadensys/harvester/occurrence/processor/OccurrenceProcessor.java)
@@ -22,6 +22,7 @@ Once we have the entire Dwc-A file loaded into the buffer schema, we can move it
 The class responsible for this job is [MoveToPublicSchemaJob](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/java/net/canadensys/harvester/occurrence/job/MoveToPublicSchemaJob.java).
 
 * Process GIS columns (in buffer schema)
+* Process multimedia columns - [taskDefinitions.xml](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/resources/taskDefinitions.xml)
 * Delete previous records for the resource
 * Move all the records of the resource
 * Compute the unique values
