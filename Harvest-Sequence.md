@@ -6,11 +6,11 @@ Import Darwin Core Archive into buffer space
 This step allows to import the content of a Darwin Core Archive into the buffer schema. The usage of a buffer schema ensure data integrity on the public portion of the portal during the import process.
 
 ## Distributed setup (using nodes)
-* Read Dwc-A (locally or remotely) 
+* Read Dwc-A (locally or remotely) - [PrepareDwcaTask](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/java/net/canadensys/harvester/occurrence/task/PrepareDwcaTask.java)
 * Read EML file (to extract contact information) - [DwcaEmlReader](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/java/net/canadensys/harvester/occurrence/reader/DwcaEmlReader.java)
 * Read Dwc file line - [DwcaItemReader](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/java/net/canadensys/harvester/occurrence/reader/DwcaItemReader.java)
 * Process data line - [OccurrenceProcessor](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/java/net/canadensys/harvester/occurrence/processor/OccurrenceProcessor.java)
-* Stream raw data line as JSON in JMS
+* Stream raw data line as JSON in JMS - [StreamDwcContentStep](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/java/net/canadensys/harvester/occurrence/step/stream/StreamDwcContentStep.java)
 * Stream resource information as object as object in JMS
 * Wait from completion
 
