@@ -1,3 +1,5 @@
+Available in the `lontra-harvester-cli` folder
+
 # Requirements
 * Application is [setup](https://github.com/WingLongitude/lontra-harvester/wiki/SourceSetup)
 * The file `lontra-havester-cli/harvester-config.properties` contains the information to access the database
