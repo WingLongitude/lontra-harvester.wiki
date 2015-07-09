@@ -1,0 +1,1 @@
+The easiest way to add a resource to lontra-harvester is to use the `lontra-harvester-ui`.
