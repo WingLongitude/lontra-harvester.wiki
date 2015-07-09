@@ -5,7 +5,7 @@
 Maven should point to the Java >= 7 JDK. You can check that by running `mvn -version`.
 
 ## Local dependencies
-The Lontra Harvester relies on 1 component that is not yet available in a central repository. You would need to clone them and install it locally:
+The Lontra Harvester relies on 2 components that is not yet available in a central repository. You would need to clone them and install it locally:
 
 **narwhal-processor**
 ```bash
