@@ -1,7 +1,7 @@
 This page assumes you already read [SourceSetup](https://github.com/WingLongitude/lontra-harvester/wiki/SourceSetup) page.
 
 # Database Setup
-Database scripts are available in the [liger-data-access](https://github.com/WingLongitude/liger-data-access/tree/master/src/main/resources/script/occurrence) project.
+Database migration (and initialization) can be applied using the cli [database-migration](wiki/Command-Line-usage#database-migration).
 
 **Occurrence tables**
 
