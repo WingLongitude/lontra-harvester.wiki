@@ -3,16 +3,6 @@ This page assumes you already read [SourceSetup](https://github.com/WingLongitud
 # Database Setup
 Database migration (and initialization) can be applied using the cli [database-migration](https://github.com/WingLongitude/lontra-harvester/wiki/Command-Line-usage#database-migration).
 
-**Occurrence tables**
-
-Occurrence tables are organized into 2 different schemas: the 'public' and the 'buffer' schemas. The 'public' schema contains all publicly visible data. Tables in the 'buffer' schema are used while preparing, processing and validating data. Their contents are migrated to tables in the 'public' schema at the completion of a successful harvesting and indexing routine. May the processing or validation fail, only the 'buffer' schema will be affected leaving the 'public' schema untouched and safe to be consumed without having lost integrity.
-
-**Management tables**
-
-To manage the different resources, the harvester's default implementation uses 3 tables. The `dwca_resource` table contains known resources. The `publisher` table keeps record of the publisher concept, representing the institution that published a resource. The `dwca_resource` table relates to the `publisher` table by the `publisher_fkey` field it possesses. 
-
-The `import_log` table is used for information purposes but could eventually be used with the IPT RSS feed to trigger harvest events.
-
 # Configuration file
 The configuration file resides inside the `config` folders of both `lontra-harvester-ui` and `lontra-harvester-node` modules. The file must be named `harvester-config.properties` and the configurations in both node and ui modules must point to each other in order to ensure the modules communicate properly. You may want to simply copy and adjust `harvester-config.properties.example` file.
 
