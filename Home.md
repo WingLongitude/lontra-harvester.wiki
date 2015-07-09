@@ -6,6 +6,7 @@ The lontra-harvester permits import of an occurrence Darwin Core Archive (DwC-A)
 * [Concepts](wiki/Concepts)
 * [Harvest Sequence](wiki/Harvest-Sequence)
 * [FAQ](wiki/FAQ)
+* [Possible Issues](wiki/Possible-Issues)
 
 ### Setup
 * [Source Setup](wiki/SourceSetup)
