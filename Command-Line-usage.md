@@ -5,7 +5,7 @@ Available in the `lontra-harvester-cli` folder
 * The file `lontra-havester-cli/harvester-config.properties` contains the information to access the database
 
 ## Database migration
-The `lontra-cli` allows you to apply database migration script. Migration scripts are managed by Liquibase, more information available in the [liger-data-access](https://github.com/WingLongitude/liger-data-access/wiki/Liquibase) wiki.
+The `lontra-cli` allows you to apply database migration script. Migration scripts are managed by Liquibase, more technical information can be found on the [liger-data-access](https://github.com/WingLongitude/liger-data-access/wiki/Liquibase) wiki.
 
 **Note: Rollback scripts are not yet fully functional, in doubt about the migration scripts, backup you database manually before going further.**
 
