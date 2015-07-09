@@ -1,6 +1,6 @@
 # Requirements
 * Application is [setup](https://github.com/WingLongitude/lontra-harvester/wiki/SourceSetup)
-* The file `lontra-havester-cli/config.properties` contains the information to access the database
+* The file `lontra-havester-cli/harvester-config.properties` contains the information to access the database
 
 ## Database migration
 The `lontra-cli` allows you to apply database migration script. Migration scripts are managed by Liquibase, more information available in the [liger-data-access](https://github.com/WingLongitude/liger-data-access/wiki/Liquibase) wiki.
