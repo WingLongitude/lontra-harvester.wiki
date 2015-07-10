@@ -25,12 +25,8 @@ The Lontra Harvester is split into 4 modules:
  * lontra-harvester-node
  * lontra-harvester-cli
 
-Create an Eclipse project:
-```bash
-mvn eclipse:eclipse
-```
-
 ## Build the application
+Inside 'lontra-harvester' folder:
 ```bash
 mvn clean package
 ```
@@ -44,6 +40,12 @@ To run the application on another machine, you will need the node jar file, the 
 Alternatively, you might want to build only the lontra-harvester-lib to include it in your project:
 ```bash
 mvn --projects lontra-harvester-lib clean package
+```
+
+## Eclipse project
+If you want to generate an Eclipse project:
+```bash
+mvn eclipse:eclipse
 ```
 
 ## Possible issues
