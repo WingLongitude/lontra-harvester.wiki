@@ -34,7 +34,7 @@ mvn clean package
 ```
 The resulting jars will be available in the `dist/target` folder.
 
-To run the application on another machine, you will need the the jar file, the `lib` and the `config` folder.
+To run the application on another machine, you will need the the jar file, the `lib` and the `config` folder. The configuration file will be covered in the [Setup](https://github.com/WingLongitude/lontra-harvester/wiki/Setup#configuration-file) page.
 
 Alternatively, you might want to build only the lontra-harvester-lib to include it in your project:
 ```bash
