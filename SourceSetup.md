@@ -25,17 +25,16 @@ The Lontra Harvester is split into 4 modules:
  * lontra-harvester-node
  * lontra-harvester-cli
 
+There is a 5th module called `dist` that is used to simplify binaries access.
+
 ## Build the application
 Inside 'lontra-harvester' folder:
 ```bash
 mvn clean package
 ```
-The resulting jar(s) will be:
- * UI, in `lontra-harvester-ui/target` folder.
- * Node, in `lontra-harvester-node/target` folder.
- * Command-line tool, in `lontra-harvester-cli/target` folder.
+The resulting jars will be available in the `dist/target` folder.
 
-To run the application on another machine, you will need the node jar file, the `lib` and the `config` folder.
+To run the application on another machine, you will need the the jar file, the `lib` and the `config` folder.
 
 Alternatively, you might want to build only the lontra-harvester-lib to include it in your project:
 ```bash
