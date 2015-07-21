@@ -4,7 +4,9 @@ This page assumes you already read [SourceSetup](https://github.com/WingLongitud
 Database migration (and initialization) can be applied using the cli [database-migration](https://github.com/WingLongitude/lontra-harvester/wiki/Command-Line-usage#database-migration).
 
 # Configuration file
-The configuration file resides inside the `config` folders of each application `lontra-harvester-ui`, `lontra-harvester-node` and `lontra-harvester-cli` modules. The file must be named `harvester-config.properties` and the configurations in both node and ui modules must point to each other in order to ensure the modules communicate properly. You may want to simply copy and adjust `harvester-config.properties.example` file.
+There is 2 ways to use the configuration file(s). It is possible to use the same configuration file for all applications by using the `config` in the root `lontra-harvester` folder and running applications from the `dist/target` folder. Additionally, each application can have its own configuration file in its own `config` folder if it's run from its own `target` folder.
+
+In all cases the file must be named `harvester-config.properties`. You may want to simply copy and adjust `harvester-config.properties.example` file.
 
 # Enable logging
 An example is available in the `src/main/resources` folder. The file must be named `log4j.xml` and you may want to change the location of the generated log file. It is important to watch over the log information while indexing, because sometimes errors not displayed in the UI console will be output in log files only and help you detect and solve issues.
