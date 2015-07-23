@@ -3,6 +3,7 @@ The easiest way to add a resource to lontra-harvester is to use the `lontra-harv
 To illustrate the required information the following resource will be used as example: http://data.canadensys.net/ipt/resource.do?r=qfa-bryophyte-specimens
 
 From the main interface, press the 'Add resource' button.
+
 Information required:
 * Name: Name to give to this resource so can recognize it from a list e.g. `Herbier Louis-Marie (QFA) - Collection de bryophytes`
 * URL: URL of the Darwin Core Archive file e.g. `http://data.canadensys.net/ipt/archive.do?r=qfa-bryophyte-specimens`
