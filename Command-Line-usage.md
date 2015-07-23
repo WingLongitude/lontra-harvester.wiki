@@ -1,5 +1,5 @@
 # Requirements
-* Application is [setup](https://github.com/WingLongitude/lontra-harvester/wiki/SourceSetup)
+* Application is [setup](https://github.com/WingLongitude/lontra-harvester/wiki/Setup)
 * The file `dist/harvester-config.properties` contains the information to access the database
 
 All commands are from `dist/target` folder and the jar file will have a version number (e.g. lontra-harvester-cli-1.1-SNAPSHOT.jar).
