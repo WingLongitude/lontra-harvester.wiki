@@ -39,6 +39,11 @@ java -jar lontra-harvester-cli.jar --list
 ```
 
 ## Harvest a resource
+Harvest a specific resource:
 ```bash
 java -jar lontra-harvester-cli.jar --harvest 4
+```
+Harvest a resource that requires to be harvested:
+```bash
+java -jar lontra-harvester-cli.jar --harvest
 ```
