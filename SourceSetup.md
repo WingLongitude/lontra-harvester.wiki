@@ -50,3 +50,5 @@ mvn eclipse:eclipse
 ## Possible issues
 * Maven failing on `Fatal error compiling: invalid target release: 1.7`
  * Check that `mvn -version` points to a JDK >= 7
+
+Next step: [Setup](wiki/Setup)
