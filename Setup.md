@@ -27,3 +27,5 @@ You can start a lontra-harvester node on any computer where Java (>1.6) is insta
 
 ## Manager UI
 The user interface is required to start jobs. You can start the UI (previously [built](https://github.com/WingLongitude/lontra-harvester/wiki/SourceSetup#wiki-build-the-application)) with the following command: `java -jar lontra-harvester-ui-X.Y.jar`. Notice that you must change `X`and `Y` values by the current proper version values. Ex.: version 0.4 would result in `X` = 0 and `Y` = 4: `java -jar lontra-harvester-ui-0.4.jar`.
+
+Next Step: [Add Resource](Add-Resource)
