@@ -13,7 +13,14 @@ An example is available in the `src/main/resources` folder. The file must be nam
 
 # Distributed Setup
 ## ActiveMQ
-An [ActiveMQ](http://activemq.apache.org/) broker is required to run the lontra-harvester in a distributed environment. You also need to start ActiveMQ `activemq start`. If you need to access and manage the ActiveMQ queue, you can connect to it through a browser on the host machine at `http://localhost:8161/admin/queues.jsp` or access jconsole in command line, connecting to this default instance: `service:jmx:rmi:///jndi/rmi://localhost:1099/jmxrmi`.
+An [ActiveMQ](http://activemq.apache.org/) broker is required to run the lontra-harvester in a distributed environment.
+
+From Ubuntu
+```
+sudo apt-get install activemq
+```
+
+You also need to start ActiveMQ `activemq start`. If you need to access and manage the ActiveMQ queue, you can connect to it through a browser on the host machine at `http://localhost:8161/admin/queues.jsp` or access jconsole in command line, connecting to this default instance: `service:jmx:rmi:///jndi/rmi://localhost:1099/jmxrmi`.
 
 ## Nodes
 You can start a lontra-harvester node on any computer where Java (>1.6) is installed. The computer must have access to the ActiveMQ broker and the targeted database. You can start a node (previously [built](https://github.com/WingLongitude/lontra-harvester/wiki/SourceSetup#wiki-build-the-application)) with the following command: `java -jar lontra-harvester-node-X.Y.jar -brokerip 127.0.0.1`. Notice that you must change `X`and `Y` values by the current proper version values. Ex.: version 0.4 would result in `X` = 0 and `Y` = 4: `java -jar lontra-harvester-node-0.4.jar -brokerip 127.0.0.1`
