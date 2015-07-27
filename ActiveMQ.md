@@ -8,4 +8,5 @@ wget https://repository.apache.org/content/repositories/releases/org/apache/acti
 tar zxvf apache-activemq-5.11.1-bin.tar.gz
 cd apache-activemq-5.11.1/bin
 chmod 755 activemq
+ln -snf  /opt/apache-activemq-5.11.1/bin/activemq /etc/init.d/activemq
 ```
