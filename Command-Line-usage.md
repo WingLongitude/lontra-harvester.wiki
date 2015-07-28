@@ -9,8 +9,9 @@ To create the database structure:
 ```bash
 java -jar lontra-harvester-cli.jar --migrate create
 ```
-**Note**: Liquibase will not create geospatial columns. Please refer to [this page](https://github.com/WingLongitude/liger-data-access/wiki/PostgreSQL-Setup#geospatial-columns).
 This command will create the reference database structure and apply all migrations. After successfully running this command on an empty database the result will be an up-to-date database structure.
+
+**Note**: Liquibase will not create geospatial columns. Please refer to [this page](https://github.com/WingLongitude/liger-data-access/wiki/PostgreSQL-Setup#geospatial-columns).
 
 ## Database migration
 If you already have the database structure but need to 'upgrade' to a newer version, you can migrate your database structure.
