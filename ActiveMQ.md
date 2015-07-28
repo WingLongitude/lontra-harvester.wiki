@@ -10,3 +10,6 @@ cd apache-activemq-5.11.1/bin
 chmod 755 activemq
 ln -snf  /opt/apache-activemq-5.11.1/bin/activemq /etc/init.d/activemq
 ```
+
+For production environment consider running activeMQ with its own user:
+http://activemq.apache.org/unix-shell-script.html#UnixShellScript-Runningactivemqasaunixdaemon
