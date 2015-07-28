@@ -12,7 +12,7 @@ This job allows to import the content of a Darwin Core Archive into the buffer s
 * Read Dwc file line - [DwcaItemReader](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/java/net/canadensys/harvester/occurrence/reader/DwcaItemReader.java)
 * Process data line - [OccurrenceProcessor](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/java/net/canadensys/harvester/occurrence/processor/OccurrenceProcessor.java)
 * Stream raw data line as JSON in JMS - [StreamDwcContentStep](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/java/net/canadensys/harvester/occurrence/step/stream/StreamDwcContentStep.java)
-* Stream resource information as object as object in JMS
+* Stream resource information object in JMS
 * Wait from completion
 
 # MoveToPublic Job
@@ -25,7 +25,6 @@ The class responsible for this job is [MoveToPublicSchemaJob](https://github.com
 * Process multimedia columns - [taskDefinitions.xml](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/resources/taskDefinitions.xml)
 * Delete previous records for the resource
 * Move all the records of the resource
-* Compute the unique values
 * Record import event
 * Post process data (Eg.: update record counts, set occurrence fields required to build unique values, etc.)
 
