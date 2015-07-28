@@ -1,7 +1,7 @@
 This page assumes you already read [SourceSetup](https://github.com/WingLongitude/lontra-harvester/wiki/SourceSetup) page.
 
 # Database Setup
-Database migration (and initialization) can be applied using the cli [database-migration](https://github.com/WingLongitude/lontra-harvester/wiki/Command-Line-usage#database-migration).
+Database migration (and initialization) can be applied using the cli [database-creation](https://github.com/WingLongitude/lontra-harvester/wiki/Command-Line-usage#database-creation).
 
 # Configuration file
 There is 2 ways to use the configuration file(s). It is possible to use the same configuration file for all applications by using the `config` in the root `lontra-harvester` folder and running applications from the `dist/target` folder. Additionally, each application can have its own configuration file in its own `config` folder if it's run from its own `target` folder.
