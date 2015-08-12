@@ -23,11 +23,10 @@ The class responsible for this job is [MoveToPublicSchemaJob](https://github.com
 
 * Process GIS columns (in buffer schema) - [ComputeGISDataTask](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/java/net/canadensys/harvester/occurrence/task/ComputeGISDataTask.java)
 * Process multimedia columns - [taskDefinitions.xml](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/resources/taskDefinitions.xml)
-* Delete previous records for the resource
-* Move all the records of the resource
-* Record import event
+* Delete previous records and move the new records for the resource - [ReplaceOldOccurrenceTask](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/java/net/canadensys/harvester/occurrence/task/ReplaceOldOccurrenceTask.java)
+* Record import event - [RecordImportTask](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/java/net/canadensys/harvester/occurrence/task/RecordImportTask.java)
 * Post process data (Eg.: update record counts, set occurrence fields required to build unique values, etc.)
 
 # ComputeUniqueValue job
 This job is used to pre-compute different counts. It could be replaced by an indexing tool once ready.
-The class responsible for this job is [ComputeUniqueValueJob](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/java/net/canadensys/harvester/occurrence/job/ComputeUniqueValueJob.java)
+The class responsible for this job is [ComputeUniqueValueJob](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/java/net/canadensys/harvester/occurrence/job/ComputeUniqueValueJob.java). This job shall always run alone to avoid wrong counts of values. 
