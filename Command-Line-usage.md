@@ -30,6 +30,7 @@ Harvest a specific resource while excluding some records:
 ```bash
 java -jar lontra-harvester-cli.jar --harvest 4 -e excluded.txt
 ```
+The format used for 'excluded.txt' is simply one id per line. The id refers to the column defined as the core id in the DarwinCore archive.
 
 # Database creation/migration
 ## Database creation
