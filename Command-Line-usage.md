@@ -49,3 +49,8 @@ Harvest a resource that requires to be harvested:
 ```bash
 java -jar lontra-harvester-cli.jar --harvest
 ```
+
+Harvest a specific resource while excluding some records:
+```bash
+java -jar lontra-harvester-cli.jar --harvest 4 -e excluded.txt
+```
