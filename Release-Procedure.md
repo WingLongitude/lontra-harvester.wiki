@@ -12,6 +12,7 @@ Procedure to release new version of lontra-harvester artifact.
 1. Push to GitHub
 1. From command-line:
 ```bash
+mvn clean install
 mvn release:clean release:prepare
 ```
 For now we only use the `maven-release-plugin` to handle the Git tag and version.
