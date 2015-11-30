@@ -9,7 +9,7 @@ The Lontra Harvester relies on 1 component that is not yet available in a centra
 
 **narwhal-processor**
 ```bash
-git clone git@github.com:Canadensys/narwhal-processor.git
+git clone https://github.com/Canadensys/narwhal-processor.git
 cd narwhal-processor
 mvn clean install
 ```
@@ -17,7 +17,7 @@ mvn clean install
 ## The project
 Checkout the code:
 ```bash
-git clone git@github.com:WingLongitude/lontra-harvester.git
+git clone https://github.com/WingLongitude/lontra-harvester.git
 ```
 The Lontra Harvester is split into 4 modules:
  * lontra-harvester-lib
