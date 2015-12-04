@@ -34,6 +34,8 @@ The format used for 'excluded.txt' is simply one id per line. The id refers to t
 
 # Database creation/migration
 ## Database creation
+Follow [PostgreSQL Setup](https://github.com/WingLongitude/liger-data-access/wiki/PostgreSQL-Setup) if is your first time installing database.
+
 To create the database structure:
 ```bash
 java -jar lontra-harvester-cli.jar --migrate create
